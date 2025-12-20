@@ -23,10 +23,10 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "gabriel cairns.png"
+  avatar           : "gabrielcairns.png"
   name             : "Gabriel Cairns"
   pronouns         : "he/him" # example: "she/her"  
-  bio              : "DPhil student in mathematics, interested in fluid mechanics and mathematical geoscience."
+  bio              : "PhD student in mathematics, interested in fluid mechanics and mathematical geoscience."
   location         : "Oxford, United Kingdom"
   employer         : "University of Oxford"
   uri              : # URL
