@@ -5,7 +5,7 @@ category: manusc
 permalink: /publication/groundwater_dynamics
 excerpt: 'In this paper, we use a mathematical model for seawater intrusion into sedimentary basins beneath Antarctic ice sheets to estimate the hydraulic properties of these sedimentary basins and how they exchange groundwater with the ice bed.'
 date: 2025-09-12
-#venue: 'The Cryosphere'
+venue: 'The Cryosphere'
 #slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 paperurl: 'https://tc.copernicus.org/articles/19/3725/2025/'
 #bibtexurl: 'http://academicpages.github.io/files/bibtex1.bib'
