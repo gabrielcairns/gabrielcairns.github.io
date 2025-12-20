@@ -1,5 +1,5 @@
 ---
-title: "College tutor"
+title: "Undergraduate tutorials, New College, University of Oxford"
 collection: teaching
 type: "Undergraduate courses"
 permalink: /teaching/ox-college-tutor
