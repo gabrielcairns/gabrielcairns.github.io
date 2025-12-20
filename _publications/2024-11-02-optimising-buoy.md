@@ -1,8 +1,8 @@
 ---
 title: "Optimising Buoy Design for Wave Energy Harvesting using the WITT Device."
 collection: publications
-category: conferences
-permalink: /publication/2024-11-02-optimising-buoy
+category: manusc
+permalink: /publication/optimising-buoy
 excerpt: 'Industrial study group report on using nonlinear dynamics to optimise power output from a wave energy converter.'
 date: 2024-11-02
 venue: 'Mathematics in Industry Reports'
