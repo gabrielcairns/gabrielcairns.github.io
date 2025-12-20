@@ -7,5 +7,3 @@ venue: "European Geosciences Union general meeting"
 date: 2025-05-02
 location: "Vienna, Austria"
 ---
-
-# talk description
