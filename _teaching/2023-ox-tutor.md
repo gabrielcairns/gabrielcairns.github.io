@@ -1,5 +1,5 @@
 ---
-title: "Class tutor"
+title: "Undergraduate classes, Mathematical Institute, University of Oxford"
 collection: teaching
 type: "Undergraduate and MSc courses"
 permalink: /teaching/ox-class-tutor
