@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a PhD student and researcher at the Mathematical Institute, University of Oxford. I am interested in applied mathematics and fluid mechanics, including in particular their application to the geosciences. 
+I am currently a Postdoc at the Thayer School of Engineering, Dartmouth College. I am interested in applied mathematics within the geoscience, with a particular focus on the cryosphere. My research to date has been concerned with subglacial hydrology and its importance for ice sheet dynamics.
